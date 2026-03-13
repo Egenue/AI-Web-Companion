@@ -1,0 +1,193 @@
+Build a complete full-stack web application for an AI-Powered Crop Disease Early Detection System. Generate all the necessary code, configurations, and instructions to create a working application.
+
+## APPLICATION REQUIREMENTS
+
+Create a web application with the following features:
+
+### Core Functionality
+- User registration and login system
+- Dashboard showing recent scans and sensor data
+- Image upload for crop disease detection
+- Real-time AI analysis results
+- Treatment recommendations based on diagnosis
+- IoT sensor data visualization (temperature, humidity, soil moisture)
+- Alert system for disease outbreaks
+- Multi-language support (English + local languages)
+
+### Technical Stack
+- **Frontend:** React.js with Tailwind CSS
+- **Backend:** Django REST Framework
+- **Database:** Firebase Firestore + Storage
+- **AI/ML:** TensorFlow with pre-trained MobileNetV2
+- **Authentication:** JWT-based auth
+- **Deployment:** Docker + Docker Compose
+
+## GENERATE THE FOLLOWING
+
+### 1. COMPLETE PROJECT STRUCTURE
+crop-disease-app/
+├── frontend/
+├── backend/
+├── docker-compose.yml
+├── .env.example
+└── README.md
+
+
+### 2. FRONTEND CODE (React.js)
+- Complete App.js with routing
+- Login/Register components with form validation
+- Dashboard component with charts
+- Image upload component with preview
+- Results display component
+- Sensor data visualization component
+- Alerts notification component
+- Language switcher component
+- API service layer for backend communication
+- Tailwind CSS configuration
+- Package.json with all dependencies
+
+### 3. BACKEND CODE (Django)
+- settings.py with all configurations
+- models.py for User, Scan, SensorData, Disease, Treatment
+- serializers.py for all models
+- views.py with REST endpoints:
+  - /api/auth/register
+  - /api/auth/login
+  - /api/auth/profile
+  - /api/scans/ (POST - upload image)
+  - /api/scans/history (GET)
+  - /api/sensor-data/latest (GET)
+  - /api/sensor-data/history (GET)
+  - /api/diseases/ (GET)
+  - /api/treatments/{disease_id} (GET)
+- urls.py with all routes
+- utils/ai_inference.py for TensorFlow model loading
+- requirements.txt with all dependencies
+
+### 4. AI MODEL INTEGRATION
+- Script to load pre-trained MobileNetV2
+- Image preprocessing function
+- Disease classification function
+- Confidence score calculation
+- Model quantization for faster inference
+
+### 5. DATABASE SCHEMA (Firebase)
+- Firestore collection structures:
+  - users/{userId}
+  - scans/{scanId}
+  - sensor_readings/{readingId}
+  - diseases/{diseaseId}
+  - treatments/{treatmentId}
+- Security rules for Firestore
+- Storage rules for images
+
+### 6. API DOCUMENTATION
+- Complete OpenAPI/Swagger specification
+- Example requests and responses
+- Authentication requirements
+
+### 7. DOCKER CONFIGURATION
+- Dockerfile for frontend
+- Dockerfile for backend
+- docker-compose.yml with services:
+  - frontend (port 3000)
+  - backend (port 8000)
+  - nginx (port 80)
+
+### 8. ENVIRONMENT VARIABLES
+- Frontend .env variables
+- Backend .env variables
+- Firebase configuration
+
+### 9. DEPLOYMENT INSTRUCTIONS
+- Local development setup
+- Production deployment steps
+- Environment configuration
+- Database setup
+- Model deployment
+
+### 10. TESTING SCRIPTS
+- Frontend component tests
+- Backend API tests
+- Integration tests
+
+## SPECIFIC CODE TO GENERATE
+
+### Frontend Components (write complete code):
+
+**App.js** - Main routing and layout
+```javascript
+// Complete React component with routes for:
+// - /login
+// - /register
+// - /dashboard  
+// - /scan
+// - /results/:id
+// - /sensors
+// - /alerts
+
+Backend Views (write complete code):
+views.py - All API endpoints
+
+python
+# Complete Django views with:
+# - JWT authentication
+# - Image upload handling
+# - AI inference integration
+# - Database operations
+# - Error handling
+ai_inference.py - ML model wrapper
+
+python
+# Complete TensorFlow inference code:
+# - Model loading
+# - Image preprocessing
+# - Prediction
+# - Post-processing
+Sample Data
+Example disease database with 10 common crop diseases
+
+Treatment recommendations for each disease
+
+Sample sensor data for testing
+
+OUTPUT FORMAT
+Provide the complete code files with:
+
+File path at the top of each code block
+
+All imports and dependencies
+
+Fully functional code (not pseudocode)
+
+Comments explaining key sections
+
+Error handling throughout
+
+ADDITIONAL REQUIREMENTS
+Mobile-responsive design
+
+Offline capability with service workers
+
+Progressive Web App (PWA) features
+
+Push notifications for alerts
+
+Real-time updates with WebSockets
+
+File size limits and validation
+
+Image compression before upload
+
+Rate limiting on API endpoints
+
+Input validation on all forms
+
+Secure file storage
+
+Make the code production-ready with proper security practices, error handling, and performance optimization. Include setup instructions so I can run the application immediately after copying the code.
+
+text
+
+---
+Disinclude the IoT part please

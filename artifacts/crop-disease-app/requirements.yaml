@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "Animations and page transitions"
+  "date-fns": "Date formatting"
+  "react-dropzone": "Drag and drop file uploads for crop images"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+  "recharts": "Analytics charts for dashboard"
+
+images:
+  - path: "artifacts/crop-disease-app/public/images/hero-bg.png"
+    description: "Beautiful lush green crop field with subtle high-tech glowing geometric data nodes overlay, warm sunlight, agricultural technology concept, photorealistic 8k"
+    aspect_ratio: "16:9"
+  - path: "artifacts/crop-disease-app/public/images/leaf-analysis.png"
+    description: "Close up of a vibrant green crop leaf being scanned by a futuristic glowing laser grid, dark professional background, cinematic lighting"
+    aspect_ratio: "1:1"
+  - path: "artifacts/crop-disease-app/public/images/empty-state.png"
+    description: "Minimalist 3D illustration of a magnifying glass over a healthy green leaf on a clean white background, soft studio lighting, cute and professional"
+    aspect_ratio: "1:1"
+
+notes:
+  - Uploading a scan requires POST /api/scans with multipart/form-data containing an "image" field.
+  - Using Replit Auth via @workspace/replit-auth-web for user authentication.

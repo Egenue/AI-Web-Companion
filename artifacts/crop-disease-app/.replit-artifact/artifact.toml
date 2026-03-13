@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AI Crop Disease Detection"
+version = "1.0.0"
+id = "artifacts/crop-disease-app"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 25194
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/crop-disease-app run dev"
+
+[services.env]
+PORT = "25194"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/crop-disease-app", "run", "build"]
+publicDir = "artifacts/crop-disease-app/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
